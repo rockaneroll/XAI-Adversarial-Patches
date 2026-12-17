@@ -9,13 +9,12 @@ This repository contains the code and documentation for creating an adversarial 
 
 To get started, you can open the notebook in Google Colab by clicking the link below:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1aZGfIlrOnx4wOd0ZBtRdt3ih3AT1vW27?usp=sharing#scrollTo=eHZGuy4DUNqy)
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rockaneroll/XAI-Adversarial-Patches/blob/main/aipi_assignment_2.ipynb)
 
 ### Prerequisites
 
-Ensure you have the following libraries installed. You can do this by running the command:
+To run the notebook locally, install the required libraries:
 
-```bash
-pip install -r requirements.txt
+    pip install -r requirements.txt
 
+Then open `aipi_assignment_2.ipynb` in Jupyter.
